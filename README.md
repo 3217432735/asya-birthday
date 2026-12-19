@@ -1,0 +1,2 @@
+# asya-birthday
+static site
